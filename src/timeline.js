@@ -1123,12 +1123,12 @@ function renderS7(ctx, tex, t) {
   if (t < 66.8) {
     const enter = easeOutCubic(invLerp(63.15, 63.55, t));
     const exit = easeInOutCubic(invLerp(65.75, 66.65, t));
-    // Target X tracks sequentially from string 0 -> string 1 -> string 2!
-    let shearX = 290;
-    if (t < 64.15) shearX = lerp(180, 312, enter);
-    else if (t < 65.0) shearX = lerp(312, 448, easeInOutCubic(invLerp(64.1, 64.52, t)));
-    else shearX = lerp(448, 582, easeInOutCubic(invLerp(64.95, 65.38, t)));
-    shearX -= exit * 460;
+    // Target X tracks pixel-perfectly onto screen positions of strings 0, 1, 2!
+    let shearX = 322;
+    if (t < 64.15) shearX = lerp(180, 322, enter);
+    else if (t < 65.0) shearX = lerp(322, 474, easeInOutCubic(invLerp(64.1, 64.52, t)));
+    else shearX = lerp(474, 628, easeInOutCubic(invLerp(64.95, 65.38, t)));
+    shearX -= exit * 480;
 
     // Blade opening: anticipates wide open right before each SNIP, snaps sharply to 0 at snip!
     let openAng = 0.42;
@@ -1224,7 +1224,10 @@ function renderS8(ctx, tex, t) {
   // Closing Gothic stained-glass shutter iris framing the TAMAT emblem (82.65 -> 85.00s)
   if (t > 82.65) {
     const closeP = invLerp(82.65, 84.3, t);
-    drawGothicIris(ctx, lerp(1.0, 0.18, closeP), 352);
+    // Soft theatrical veil behind closing credit emblem (keeps warm rose glow, never pure black)
+    ctx.fillStyle = `rgba(11, 13, 21, ${(0.56 * smoothstep(0.0, 0.85, closeP)).toFixed(3)})`;
+    ctx.fillRect(0, 0, STAGE_W, STAGE_H);
+    drawGothicIris(ctx, lerp(1.0, 0.22, closeP), 352);
   }
 }
 
