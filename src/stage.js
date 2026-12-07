@@ -452,9 +452,9 @@ export function drawPopUpTriptychStage(ctx, tex, t, foldProgress, drawBehindFn) 
   // 1. REVEALED INTERIOR RECESS (Shadowed Puppeteer Timber Catwalk!)
   if (f > 0.01) {
     ctx.save();
-    // Clip to central bay between hinges so recess stays cleanly inside triptych frame
+    // Clip cleanly inside triptych width while giving headroom for Sang Badut's 3-horn cap!
     ctx.beginPath();
-    ctx.rect(leftHingeX, wallTopY - 24, halfSpan * 2, wallBotY - wallTopY + 34);
+    ctx.rect(leftHingeX, wallTopY - 52, halfSpan * 2, wallBotY - wallTopY + 62);
     ctx.clip();
 
     // Warm backlit amber workshop atmosphere behind stained glass
@@ -464,13 +464,13 @@ export function drawPopUpTriptychStage(ctx, tex, t, foldProgress, drawBehindFn) 
       30,
       STAGE_W * 0.5,
       CATWALK_Y,
-      360
+      380
     );
     bg.addColorStop(0, "rgba(246, 214, 122, 0.34)");
     bg.addColorStop(0.5, "rgba(44, 30, 22, 0.92)");
     bg.addColorStop(1, "#0C0E16");
     ctx.fillStyle = bg;
-    ctx.fillRect(leftHingeX, wallTopY - 24, halfSpan * 2, wallBotY - wallTopY + 34);
+    ctx.fillRect(leftHingeX, wallTopY - 52, halfSpan * 2, wallBotY - wallTopY + 62);
 
     // Timber truss beams & pulleys overhead
     ctx.strokeStyle = PALETTE.woodMid;

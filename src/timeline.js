@@ -377,11 +377,11 @@ function drawFloorEvidence(ctx, tex, t, opts = {}) {
 
 function renderS1(ctx, tex, t) {
   const local = t - SHOTS.S1[0];
-  // Slow cinematic pull-back from King close-up to full rose window + dais
+  // Slow cinematic pull-back from King framed cleanly below upper title card
   const pull = easeInOutCubic(invLerp(0.8, 7.6, local));
-  const camZoom = lerp(1.32, 1.02, pull);
-  const camX = lerp(640, 640, pull);
-  const camY = lerp(375, 360, pull);
+  const camZoom = lerp(1.12, 1.01, pull);
+  const camX = 640;
+  const camY = lerp(322, 355, pull);
 
   withCamera(ctx, camX, camY, camZoom, 0, () => {
     drawCathedralBackdrop(ctx, tex, t, { roseY: 248, roseScale: 0.9, shaftAlpha: 0.18 });
@@ -639,7 +639,7 @@ function renderS3(ctx, tex, t) {
         t,
       });
 
-      // 3. PIOUS OATH-SWEARING NOBLE in foreground (hand on chest, jaw clacking!)
+      // 3. PIOUS OATH-SWEARING NOBLE in foreground (hand pressed solemnly across heart!)
       const jawPulse =
         Math.max(0, Math.sin((t - 22.6 - i * 0.55) * 9.5)) *
         (t < 26.8 ? 0.55 : 0.2);
@@ -647,12 +647,13 @@ function renderS3(ctx, tex, t) {
         scale: 1.06,
         facing: i === 2 ? -1 : 1,
         torsoLean: 0.08 * oathHand,
-        headTilt: 0.16 * oathHand,
+        headTilt: 0.14 * oathHand,
         hatWobble: Math.sin(t * 3 + i) * 0.06,
         jawOpen: jawPulse,
-        armL: 0.25,
-        armR: lerp(-0.15, -1.05, oathHand),
-        forearmR: lerp(0.1, -1.25, oathHand), // neatly pressed over heart!
+        armL: 0.22,
+        // Positive armR swings INWARD across chest, positive forearmR folds hand right onto heart!
+        armR: lerp(-0.1, 0.72, oathHand),
+        forearmR: lerp(0.1, 1.25, oathHand),
         t,
       });
 
@@ -870,23 +871,24 @@ function renderS6(ctx, tex, t) {
     // MONUMENTAL 2.5D FOLDING STAINED-GLASS TRIPTYCH + SANG BADUT ON CATWALK BEHIND IT!
     let jesterAnchors = null;
     drawPopUpTriptychStage(ctx, tex, t, foldProgress, () => {
-      // Sang Badut standing proudly on the elevated wooden catwalk (CATWALK_Y = 248)
-      const appear = easeOutBack(invLerp(54.8, 56.6, t), 1.15);
+      // Sang Badut standing proudly on the elevated wooden catwalk (full 3-horn cap unclipped!)
+      const appear = easeOutBack(invLerp(54.8, 56.6, t), 1.1);
       const yLift = (1 - appear) * 44;
-      jesterAnchors = drawJester(ctx, tex, 640, CATWALK_Y + yLift, {
-        scale: 0.78,
+      jesterAnchors = drawJester(ctx, tex, 640, CATWALK_Y + 12 + yLift, {
+        scale: 0.70,
         facing: 1,
-        bow: 0.06,
-        headTilt: Math.sin(t * 2.4) * 0.14,
-        hornSway: Math.sin(t * 4.2) * 0.45 + pupL * 0.35,
-        leftArm: -0.78 + pupL * 0.24,
-        leftForearm: -0.25 + pupL * 0.18,
-        rightArm: 0.78 + pupR * 0.26,
-        rightForearm: 0.22 - pupR * 0.22,
+        bow: 0.04,
+        headTilt: Math.sin(t * 2.4) * 0.12,
+        hornSway: Math.sin(t * 4.2) * 0.42 + pupL * 0.32,
+        // Wide confident puppeteer stance: left arm OUT left (+), right arm OUT right (-)
+        leftArm: 0.88 + pupL * 0.22,
+        leftForearm: -0.35 + pupL * 0.16,
+        rightArm: -0.88 + pupR * 0.24,
+        rightForearm: 0.35 - pupR * 0.18,
         grin: 1.0,
         holdCrosses: true,
-        crossTiltL: pupL * 0.42,
-        crossTiltR: pupR * 0.48,
+        crossTiltL: pupL * 0.38,
+        crossTiltR: pupR * 0.42,
         breath: Math.sin(t * 2.6),
       });
     });
@@ -901,12 +903,14 @@ function renderS6(ctx, tex, t) {
       jawOpen: Math.max(0, pupL) * 0.65,
       pointArm: 0.85 + pupL * 0.28,
       wearCrown: true,
-      stringAlpha: 0.92,
+      // During macro intro (before fold opens) show single taut vertical golden string going UP;
+      // once doors unfold, fan strings directly from Sang Badut's live control crosses!
+      stringAlpha: 1 - smoothstep(54.5, 55.6, t),
       stringVib,
       t,
     });
 
-    // Three Nobles flanking the dais — VISIBLY PULLED BY SANG BADUT'S SECOND CONTROL CROSS!
+    // Three Nobles flanking the dais — VISIBLY PULLED BY SANG BADUT'S RIGHT CONTROL CROSS!
     const nobleDance = smoothstep(58.5, 60.2, t);
     const nWave = Math.sin(t * 4.2) * nobleDance;
 
@@ -917,9 +921,9 @@ function renderS6(ctx, tex, t) {
       torsoLean: nWave * 0.14,
       headTilt: -nWave * 0.18,
       hatWobble: nWave * 0.32,
-      armR: -0.55 - Math.abs(nWave) * 0.8,
-      forearmR: -0.25,
-      stringAlpha: 0.75 * foldProgress,
+      armR: -0.62 - Math.abs(nWave) * 0.65,
+      forearmR: -0.2,
+      stringAlpha: 0,
       t,
     });
 
@@ -930,9 +934,9 @@ function renderS6(ctx, tex, t) {
       torsoLean: -nWave * 0.14,
       headTilt: nWave * 0.2,
       hatWobble: -nWave * 0.38,
-      armR: -0.55 - Math.abs(nWave) * 0.75,
-      forearmR: -0.25,
-      stringAlpha: 0.75 * foldProgress,
+      armR: -0.62 - Math.abs(nWave) * 0.65,
+      forearmR: -0.2,
+      stringAlpha: 0,
       t,
     });
 
@@ -943,27 +947,26 @@ function renderS6(ctx, tex, t) {
       torsoLean: nWave * 0.12,
       headTilt: -nWave * 0.16,
       hatWobble: nWave * 0.3,
-      armR: -0.6 - Math.abs(nWave) * 0.7,
-      forearmR: -0.25,
-      stringAlpha: 0.75 * foldProgress,
+      armR: -0.66 - Math.abs(nWave) * 0.6,
+      forearmR: -0.2,
+      stringAlpha: 0,
       t,
     });
 
-    // Sweeping sunlit golden puppet strings visibly fanning out from Sang Badut's 2 crosses down to King & Nobles!
-    if (foldProgress > 0.25) {
-      const sa = smoothstep(0.25, 0.7, foldProgress) * 0.82;
-      const crossLX = 568 + pupL * 14;
-      const crossLY = 186 + pupL * 8;
-      const crossRX = 712 + pupR * 14;
-      const crossRY = 186 - pupR * 8;
+    // Sweeping sunlit golden puppet strings anchored DIRECTLY to Sang Badut's live Left & Right Crosses!
+    if (foldProgress > 0.25 && jesterAnchors) {
+      const sa = smoothstep(0.25, 0.72, foldProgress) * 0.86;
+      const cl = jesterAnchors.leftCross;
+      const cr = jesterAnchors.rightCross;
 
-      // Left cross -> King's crown & wrist
-      drawMarionetteString(ctx, crossLX - 26, crossLY, 636, DAIS_Y - 210, { alpha: sa, width: 1.4 });
-      drawMarionetteString(ctx, crossLX + 24, crossLY, 704, DAIS_Y - 178, { alpha: sa, vibAmp: stringVib * 0.2, vibPhase: t * 40, width: 1.5 });
-      // Right cross -> all 3 Nobles' wrists & headgear!
-      drawMarionetteString(ctx, crossRX - 28, crossRY, 218, FLOOR_Y - 190, { alpha: sa * 0.88, width: 1.3 });
-      drawMarionetteString(ctx, crossRX + 8, crossRY, 968, FLOOR_Y - 196, { alpha: sa * 0.92, width: 1.35 });
-      drawMarionetteString(ctx, crossRX + 34, crossRY, 1106, FLOOR_Y - 188, { alpha: sa * 0.88, width: 1.3 });
+      // Left control cross -> Puppet King's crown & pointing wrist + Duke's raised gauntlet
+      drawMarionetteString(ctx, cl.x - 24, cl.y, 268, FLOOR_Y - 118, { alpha: sa * 0.88, width: 1.35 });
+      drawMarionetteString(ctx, cl.x, cl.y, 636, DAIS_Y - 222, { alpha: sa, width: 1.45 });
+      drawMarionetteString(ctx, cl.x + 26, cl.y, 756, DAIS_Y - 156, { alpha: sa, vibAmp: stringVib * 0.2, vibPhase: t * 40, width: 1.5 });
+      // Right control cross -> Cardinal's raised wrist/mitre & Duchess's raised wrist/hennin!
+      drawMarionetteString(ctx, cr.x - 22, cr.y, 922, FLOOR_Y - 120, { alpha: sa * 0.92, width: 1.35 });
+      drawMarionetteString(ctx, cr.x + 6, cr.y, 976, FLOOR_Y - 240, { alpha: sa * 0.82, width: 1.25 });
+      drawMarionetteString(ctx, cr.x + 28, cr.y, 1062, FLOOR_Y - 118, { alpha: sa * 0.9, width: 1.35 });
     }
 
     drawAmbientDust(ctx, t, 1.15, foldProgress * 28);
@@ -1176,10 +1179,11 @@ function renderS8(ctx, tex, t) {
         Math.sin(t * 2.6) * 0.18 +
         dampedOsc(t - 78.95, 2.6, 1.3) * 0.45 +
         dampedOsc(t - 80.9, 2.0, 1.5) * 0.25,
-      leftArm: -0.45 - bowP * 0.95,
-      leftForearm: -0.4 - bowP * 0.45,
-      rightArm: 0.35 + bendP * 0.65 - flickP * 1.75 + bowP * 0.72,
-      rightForearm: 0.35 - flickP * 0.45 + bowP * 0.4,
+      // Sweeping outward theatrical flourish arms (leftArm > 0 left, rightArm < 0 right!)
+      leftArm: 0.42 + bowP * 0.95,
+      leftForearm: -0.22 - bowP * 0.35,
+      rightArm: -0.42 - bendP * 0.55 - flickP * 1.55 - bowP * 0.82,
+      rightForearm: 0.22 - flickP * 0.35 + bowP * 0.35,
       grin: 1.0,
       blink: (t > 77.7 && t < 77.84) || (t > 81.9 && t < 82.04) ? 1 : 0,
       crownOnHorn,
@@ -1269,29 +1273,31 @@ export function renderAssetView(ctx, tex, asset, view) {
   if (asset === "jester") {
     drawGroundShadow(ctx, 640, FLOOR_Y + 4, 88, 16, 0.5);
     if (view === "front") {
-      drawJester(ctx, tex, 640, FLOOR_Y, { scale: 1.55, grin: 0.9, hornSway: 0.1 });
+      drawJester(ctx, tex, 640, FLOOR_Y, { scale: 1.55, leftArm: 0.36, rightArm: -0.36, grin: 0.9, hornSway: 0.1 });
     } else if (view === "action-strings") {
       drawJester(ctx, tex, 640, FLOOR_Y, {
-        scale: 1.48,
-        leftArm: -0.78,
-        rightArm: 0.78,
+        scale: 1.44,
+        leftArm: 0.86,
+        leftForearm: -0.32,
+        rightArm: -0.86,
+        rightForearm: 0.32,
         holdCrosses: true,
-        crossTiltL: 0.25,
-        crossTiltR: -0.25,
+        crossTiltL: 0.22,
+        crossTiltR: -0.22,
         hornSway: 0.4,
       });
     } else if (view === "bow") {
       drawJester(ctx, tex, 640, FLOOR_Y, {
         scale: 1.48,
         bow: 0.85,
-        leftArm: -1.35,
-        rightArm: 1.0,
+        leftArm: 1.25,
+        rightArm: -1.15,
         crownOnHorn: true,
         crownSwing: 0.25,
       });
     } else {
       // detail-head close-up
-      drawJester(ctx, tex, 640, 860, { scale: 2.55, crownOnHorn: true, grin: 1.0, headTilt: -0.06 });
+      drawJester(ctx, tex, 640, 860, { scale: 2.55, leftArm: 0.35, rightArm: -0.35, crownOnHorn: true, grin: 1.0, headTilt: -0.06 });
     }
   } else if (asset === "king-puppet") {
     if (view === "seated") {
@@ -1347,14 +1353,14 @@ export function renderAssetView(ctx, tex, asset, view) {
       drawCathedralBackdrop(ctx, tex, 55.8);
       drawCathedralFloor(ctx, tex, { causticShift: 80, causticAlpha: 0.3 });
       drawPopUpTriptychStage(ctx, tex, 55.8, 0.48, () => {
-        drawJester(ctx, tex, 640, CATWALK_Y, { scale: 0.78, holdCrosses: true });
+        drawJester(ctx, tex, 640, CATWALK_Y + 12, { scale: 0.7, leftArm: 0.85, rightArm: -0.85, holdCrosses: true });
       });
       drawThroneDais(ctx, tex, 640);
     } else if (view === "open-catwalk") {
       drawCathedralBackdrop(ctx, tex, 59.5);
       drawCathedralFloor(ctx, tex, { causticShift: 140, causticAlpha: 0.36 });
       drawPopUpTriptychStage(ctx, tex, 59.5, 1.0, () => {
-        drawJester(ctx, tex, 640, CATWALK_Y, { scale: 0.78, leftArm: -0.78, rightArm: 0.78, holdCrosses: true });
+        drawJester(ctx, tex, 640, CATWALK_Y + 12, { scale: 0.7, leftArm: 0.88, leftForearm: -0.32, rightArm: -0.88, rightForearm: 0.32, holdCrosses: true });
       });
       drawThroneDais(ctx, tex, 640);
     } else {
@@ -1365,11 +1371,11 @@ export function renderAssetView(ctx, tex, asset, view) {
 
   // Crisp studio asset/view badge in top-left corner
   ctx.fillStyle = "rgba(12,14,22,0.82)";
-  ctx.fillRect(24, 24, 340, 42);
+  ctx.fillRect(24, 24, 430, 42);
   ctx.strokeStyle = PALETTE.gold;
   ctx.lineWidth = 1.4;
-  ctx.strokeRect(24, 24, 340, 42);
+  ctx.strokeRect(24, 24, 430, 42);
   ctx.fillStyle = PALETTE.ivory;
-  ctx.font = "600 20px 'Cinzel', serif";
-  ctx.fillText(`${asset.toUpperCase()}  —  ${view}`, 38, 52);
+  ctx.font = "600 19px 'Cinzel', serif";
+  ctx.fillText(`${asset.toUpperCase()}  —  ${view}`, 38, 51);
 }

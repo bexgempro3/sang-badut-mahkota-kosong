@@ -75,11 +75,11 @@ export function createOverlay(svgEl) {
 
     <!-- Illuminated Opening Title Card (S1 upper arch negative space) -->
     <g id="openingTitle" opacity="0" filter="url(#titleDrop)">
-      <rect x="260" y="34" width="760" height="104" rx="6" fill="rgba(12,14,22,0.72)" stroke="#E3A72F" stroke-opacity="0.58" stroke-width="1.4"/>
-      <line x1="310" y1="54" x2="970" y2="54" stroke="#E3A72F" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="640" y="92" text-anchor="middle" font-family="'Cinzel', serif" font-weight="700" font-size="35" letter-spacing="4.5" fill="url(#goldTextGrad)">SANG BADUT &amp; MAHKOTA KOSONG</text>
-      <text x="640" y="122" text-anchor="middle" font-family="'EB Garamond', serif" font-style="italic" font-size="18.5" letter-spacing="2.2" fill="#F5ECD7" fill-opacity="0.92">Sebuah Satir Kaca Patri Abad Pertengahan</text>
-      <line x1="380" y1="132" x2="900" y2="132" stroke="#E3A72F" stroke-opacity="0.45" stroke-width="1"/>
+      <rect x="190" y="24" width="900" height="98" rx="6" fill="rgba(12,14,22,0.78)" stroke="#E3A72F" stroke-opacity="0.62" stroke-width="1.5"/>
+      <line x1="240" y1="42" x2="1040" y2="42" stroke="#E3A72F" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="640" y="79" text-anchor="middle" font-family="'Cinzel', serif" font-weight="700" font-size="33" letter-spacing="3.5" fill="url(#goldTextGrad)">SANG BADUT &amp; MAHKOTA KOSONG</text>
+      <text x="640" y="107" text-anchor="middle" font-family="'EB Garamond', serif" font-style="italic" font-size="18.5" letter-spacing="2.2" fill="#F5ECD7" fill-opacity="0.92">Sebuah Satir Kaca Patri Abad Pertengahan</text>
+      <line x1="330" y1="116" x2="950" y2="116" stroke="#E3A72F" stroke-opacity="0.45" stroke-width="1"/>
     </g>
 
     <!-- Closing Credit Card (S8 inside Gothic iris) -->
