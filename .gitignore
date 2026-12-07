@@ -5,5 +5,7 @@ audio/.groq-cache.json
 audio/mix.wav
 out/film.mp4
 out/verify.txt
+out/lookdev/downloaded/
+out/qa/downloaded/
 chunk_*.mp4
 *.log
