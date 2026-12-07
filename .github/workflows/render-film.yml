@@ -28,6 +28,12 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Ensure FFmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+
       - name: Cache Playwright browsers
         id: pw-cache
         uses: actions/cache@v4
@@ -106,6 +112,12 @@ jobs:
         with:
           node-version: "22"
 
+      - name: Ensure FFmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+
       - name: Cache Playwright browsers
         id: pw-cache
         uses: actions/cache@v4
@@ -156,6 +168,12 @@ jobs:
           pattern: chunk-*
           merge-multiple: true
           path: chunks
+
+      - name: Ensure FFmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
 
       - name: Concatenate chunks & mux audio with two-pass loudnorm
         run: |
