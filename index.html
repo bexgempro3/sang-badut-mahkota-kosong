@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=1280, height=720, initial-scale=1" />
+  <title>Sang Badut &amp; Mahkota Kosong</title>
+  <style>
+    @font-face {
+      font-family: "Cinzel";
+      src: url("./assets/fonts/Cinzel.ttf") format("truetype");
+      font-weight: 400 900;
+      font-style: normal;
+      font-display: block;
+    }
+    @font-face {
+      font-family: "EB Garamond";
+      src: url("./assets/fonts/EBGaramond.ttf") format("truetype");
+      font-weight: 400 800;
+      font-style: normal;
+      font-display: block;
+    }
+    @font-face {
+      font-family: "EB Garamond";
+      src: url("./assets/fonts/EBGaramond-Italic.ttf") format("truetype");
+      font-weight: 400 800;
+      font-style: italic;
+      font-display: block;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1280px;
+      height: 720px;
+      overflow: hidden;
+      background: #0E1019;
+    }
+    #frame {
+      position: relative;
+      width: 1280px;
+      height: 720px;
+      overflow: hidden;
+    }
+    #stage, #overlay {
+      position: absolute;
+      inset: 0;
+      width: 1280px;
+      height: 720px;
+      display: block;
+    }
+    #overlay {
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body>
+  <div id="frame">
+    <canvas id="stage" width="1280" height="720"></canvas>
+    <svg id="overlay" viewBox="0 0 1280 720" width="1280" height="720" xmlns="http://www.w3.org/2000/svg"></svg>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

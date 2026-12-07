@@ -1,0 +1,1418 @@
+{
+  "model": "whisper-large-v3",
+  "duration": 82.149998592,
+  "text": " Raja wafat terlalu mendadak untuk penguasa yang gemar menunda pajak. Belum dingin tahtanya, mahkota emas itu sudah bosan diam. Di meja perjamuan, tiga bangsawan langsung berkabung dengan cara paling jujur. Menghantam piala, mengunci kas, dan menakar racun. Bibir mereka fasih mengucap sumpah setia. Tangan menempel di dada, sementara bayangan di kaca patris sibuk mengasah belati. Lalu tirai beludru terbuka. Sang Raja duduk tegak, matanya hampa. Telunjuknya terangkat pelan menghakimi seluruh ruangan. Kepanikan memang pengacara terburuk. Seketika mereka saling tuding, melempar belati, botol racun, dan daftar suap demi terlihat paling suci. Padahal tak ada mujizat di balik kaca patri. Yang menggerakkan Sang Raja adalah si badut istana. Satu palang untuk boneka, satu lagi menuntun keserakahan mereka. Tiga guntingan kecil mengakhiri sandiwara. Saat benang putus, yang tersisa hanya tumpukan gelar mewah di atas bukti mereka sendiri. Mahkota kosong itu berhenti di sepatu sang badut. Ia tak memakainya di dahi, cukup digantung di ujung topi bersama lonceng lelucon istana.",
+  "words": [
+    {
+      "word": "Raja",
+      "start": 0.24,
+      "end": 0.74
+    },
+    {
+      "word": "wafat",
+      "start": 0.74,
+      "end": 1.38
+    },
+    {
+      "word": "terlalu",
+      "start": 1.38,
+      "end": 2.2
+    },
+    {
+      "word": "mendadak",
+      "start": 2.2,
+      "end": 2.68
+    },
+    {
+      "word": "untuk",
+      "start": 2.68,
+      "end": 2.94
+    },
+    {
+      "word": "penguasa",
+      "start": 2.94,
+      "end": 3.36
+    },
+    {
+      "word": "yang",
+      "start": 3.36,
+      "end": 3.54
+    },
+    {
+      "word": "gemar",
+      "start": 3.54,
+      "end": 4.08
+    },
+    {
+      "word": "menunda",
+      "start": 4.08,
+      "end": 4.46
+    },
+    {
+      "word": "pajak.",
+      "start": 4.46,
+      "end": 5.52
+    },
+    {
+      "word": "Belum",
+      "start": 5.94,
+      "end": 6.12
+    },
+    {
+      "word": "dingin",
+      "start": 6.12,
+      "end": 6.58
+    },
+    {
+      "word": "tahtanya,",
+      "start": 6.58,
+      "end": 7.86
+    },
+    {
+      "word": "mahkota",
+      "start": 7.86,
+      "end": 8.32
+    },
+    {
+      "word": "emas",
+      "start": 8.32,
+      "end": 8.58
+    },
+    {
+      "word": "itu",
+      "start": 8.58,
+      "end": 8.84
+    },
+    {
+      "word": "sudah",
+      "start": 8.84,
+      "end": 9.2
+    },
+    {
+      "word": "bosan",
+      "start": 9.2,
+      "end": 9.86
+    },
+    {
+      "word": "diam.",
+      "start": 9.86,
+      "end": 10.76
+    },
+    {
+      "word": "Di",
+      "start": 11.06,
+      "end": 11.18
+    },
+    {
+      "word": "meja",
+      "start": 11.18,
+      "end": 11.46
+    },
+    {
+      "word": "perjamuan,",
+      "start": 11.46,
+      "end": 12.56
+    },
+    {
+      "word": "tiga",
+      "start": 12.56,
+      "end": 12.68
+    },
+    {
+      "word": "bangsawan",
+      "start": 12.68,
+      "end": 13.16
+    },
+    {
+      "word": "langsung",
+      "start": 13.16,
+      "end": 13.62
+    },
+    {
+      "word": "berkabung",
+      "start": 13.62,
+      "end": 14.3
+    },
+    {
+      "word": "dengan",
+      "start": 14.3,
+      "end": 14.52
+    },
+    {
+      "word": "cara",
+      "start": 14.52,
+      "end": 15
+    },
+    {
+      "word": "paling",
+      "start": 15,
+      "end": 15.32
+    },
+    {
+      "word": "jujur.",
+      "start": 15.32,
+      "end": 16.3
+    },
+    {
+      "word": "Menghantam",
+      "start": 16.8,
+      "end": 17.34
+    },
+    {
+      "word": "piala,",
+      "start": 17.34,
+      "end": 18.32
+    },
+    {
+      "word": "mengunci",
+      "start": 18.32,
+      "end": 18.8
+    },
+    {
+      "word": "kas,",
+      "start": 18.8,
+      "end": 19.96
+    },
+    {
+      "word": "dan",
+      "start": 19.96,
+      "end": 20.14
+    },
+    {
+      "word": "menakar",
+      "start": 20.14,
+      "end": 20.76
+    },
+    {
+      "word": "racun.",
+      "start": 20.76,
+      "end": 21.18
+    },
+    {
+      "word": "Bibir",
+      "start": 22.06,
+      "end": 22.36
+    },
+    {
+      "word": "mereka",
+      "start": 22.36,
+      "end": 22.7
+    },
+    {
+      "word": "fasih",
+      "start": 22.7,
+      "end": 23.18
+    },
+    {
+      "word": "mengucap",
+      "start": 23.18,
+      "end": 23.6
+    },
+    {
+      "word": "sumpah",
+      "start": 23.6,
+      "end": 24
+    },
+    {
+      "word": "setia.",
+      "start": 24,
+      "end": 24.92
+    },
+    {
+      "word": "Tangan",
+      "start": 25.08,
+      "end": 25.22
+    },
+    {
+      "word": "menempel",
+      "start": 25.22,
+      "end": 25.72
+    },
+    {
+      "word": "di",
+      "start": 25.72,
+      "end": 25.92
+    },
+    {
+      "word": "dada,",
+      "start": 25.92,
+      "end": 26.68
+    },
+    {
+      "word": "sementara",
+      "start": 26.68,
+      "end": 27.02
+    },
+    {
+      "word": "bayangan",
+      "start": 27.02,
+      "end": 27.46
+    },
+    {
+      "word": "di",
+      "start": 27.46,
+      "end": 27.7
+    },
+    {
+      "word": "kaca",
+      "start": 27.7,
+      "end": 27.86
+    },
+    {
+      "word": "patris",
+      "start": 27.86,
+      "end": 28.16
+    },
+    {
+      "word": "sibuk",
+      "start": 28.16,
+      "end": 28.72
+    },
+    {
+      "word": "mengasah",
+      "start": 28.72,
+      "end": 29.18
+    },
+    {
+      "word": "belati.",
+      "start": 29.18,
+      "end": 29.98
+    },
+    {
+      "word": "Lalu",
+      "start": 30.36,
+      "end": 30.68
+    },
+    {
+      "word": "tirai",
+      "start": 30.68,
+      "end": 31.1
+    },
+    {
+      "word": "beludru",
+      "start": 31.1,
+      "end": 31.5
+    },
+    {
+      "word": "terbuka.",
+      "start": 31.5,
+      "end": 32.66
+    },
+    {
+      "word": "Sang",
+      "start": 33.1,
+      "end": 33.3
+    },
+    {
+      "word": "Raja",
+      "start": 33.3,
+      "end": 33.58
+    },
+    {
+      "word": "duduk",
+      "start": 33.58,
+      "end": 33.84
+    },
+    {
+      "word": "tegak,",
+      "start": 33.84,
+      "end": 34.86
+    },
+    {
+      "word": "matanya",
+      "start": 34.86,
+      "end": 35.16
+    },
+    {
+      "word": "hampa.",
+      "start": 35.16,
+      "end": 36.16
+    },
+    {
+      "word": "Telunjuknya",
+      "start": 36.28,
+      "end": 36.82
+    },
+    {
+      "word": "terangkat",
+      "start": 36.82,
+      "end": 37.44
+    },
+    {
+      "word": "pelan",
+      "start": 37.44,
+      "end": 37.84
+    },
+    {
+      "word": "menghakimi",
+      "start": 37.84,
+      "end": 38.66
+    },
+    {
+      "word": "seluruh",
+      "start": 38.66,
+      "end": 39.04
+    },
+    {
+      "word": "ruangan.",
+      "start": 39.04,
+      "end": 39.86
+    },
+    {
+      "word": "Kepanikan",
+      "start": 40.4,
+      "end": 40.92
+    },
+    {
+      "word": "memang",
+      "start": 40.92,
+      "end": 41.32
+    },
+    {
+      "word": "pengacara",
+      "start": 41.32,
+      "end": 41.76
+    },
+    {
+      "word": "terburuk.",
+      "start": 41.76,
+      "end": 42.86
+    },
+    {
+      "word": "Seketika",
+      "start": 42.84,
+      "end": 43.14
+    },
+    {
+      "word": "mereka",
+      "start": 43.14,
+      "end": 43.48
+    },
+    {
+      "word": "saling",
+      "start": 43.48,
+      "end": 43.94
+    },
+    {
+      "word": "tuding,",
+      "start": 43.94,
+      "end": 45.04
+    },
+    {
+      "word": "melempar",
+      "start": 45.04,
+      "end": 45.44
+    },
+    {
+      "word": "belati,",
+      "start": 45.44,
+      "end": 46.46
+    },
+    {
+      "word": "botol",
+      "start": 46.46,
+      "end": 46.7
+    },
+    {
+      "word": "racun,",
+      "start": 46.7,
+      "end": 47.64
+    },
+    {
+      "word": "dan",
+      "start": 47.64,
+      "end": 47.74
+    },
+    {
+      "word": "daftar",
+      "start": 47.74,
+      "end": 48.16
+    },
+    {
+      "word": "suap",
+      "start": 48.16,
+      "end": 48.5
+    },
+    {
+      "word": "demi",
+      "start": 48.5,
+      "end": 48.84
+    },
+    {
+      "word": "terlihat",
+      "start": 48.84,
+      "end": 49.3
+    },
+    {
+      "word": "paling",
+      "start": 49.3,
+      "end": 49.54
+    },
+    {
+      "word": "suci.",
+      "start": 49.54,
+      "end": 49.92
+    },
+    {
+      "word": "Padahal",
+      "start": 50.78,
+      "end": 51.42
+    },
+    {
+      "word": "tak",
+      "start": 51.42,
+      "end": 51.72
+    },
+    {
+      "word": "ada",
+      "start": 51.72,
+      "end": 51.92
+    },
+    {
+      "word": "mujizat",
+      "start": 51.92,
+      "end": 52.54
+    },
+    {
+      "word": "di",
+      "start": 52.54,
+      "end": 52.72
+    },
+    {
+      "word": "balik",
+      "start": 52.72,
+      "end": 52.92
+    },
+    {
+      "word": "kaca",
+      "start": 52.92,
+      "end": 53.1
+    },
+    {
+      "word": "patri.",
+      "start": 53.1,
+      "end": 54
+    },
+    {
+      "word": "Yang",
+      "start": 54.2,
+      "end": 54.32
+    },
+    {
+      "word": "menggerakkan",
+      "start": 54.32,
+      "end": 54.82
+    },
+    {
+      "word": "Sang",
+      "start": 54.82,
+      "end": 54.98
+    },
+    {
+      "word": "Raja",
+      "start": 54.98,
+      "end": 55.4
+    },
+    {
+      "word": "adalah",
+      "start": 55.4,
+      "end": 56.02
+    },
+    {
+      "word": "si",
+      "start": 56.02,
+      "end": 56.26
+    },
+    {
+      "word": "badut",
+      "start": 56.26,
+      "end": 56.58
+    },
+    {
+      "word": "istana.",
+      "start": 56.58,
+      "end": 57.04
+    },
+    {
+      "word": "Satu",
+      "start": 57.88,
+      "end": 58.14
+    },
+    {
+      "word": "palang",
+      "start": 58.14,
+      "end": 58.42
+    },
+    {
+      "word": "untuk",
+      "start": 58.42,
+      "end": 58.68
+    },
+    {
+      "word": "boneka,",
+      "start": 58.68,
+      "end": 59.76
+    },
+    {
+      "word": "satu",
+      "start": 59.76,
+      "end": 59.88
+    },
+    {
+      "word": "lagi",
+      "start": 59.88,
+      "end": 60.26
+    },
+    {
+      "word": "menuntun",
+      "start": 60.26,
+      "end": 61.26
+    },
+    {
+      "word": "keserakahan",
+      "start": 61.26,
+      "end": 61.82
+    },
+    {
+      "word": "mereka.",
+      "start": 61.82,
+      "end": 62.72
+    },
+    {
+      "word": "Tiga",
+      "start": 62.9,
+      "end": 63.18
+    },
+    {
+      "word": "guntingan",
+      "start": 63.18,
+      "end": 63.68
+    },
+    {
+      "word": "kecil",
+      "start": 63.68,
+      "end": 64.14
+    },
+    {
+      "word": "mengakhiri",
+      "start": 64.14,
+      "end": 64.92
+    },
+    {
+      "word": "sandiwara.",
+      "start": 64.92,
+      "end": 65.52
+    },
+    {
+      "word": "Saat",
+      "start": 66.34,
+      "end": 66.52
+    },
+    {
+      "word": "benang",
+      "start": 66.52,
+      "end": 66.76
+    },
+    {
+      "word": "putus,",
+      "start": 66.76,
+      "end": 67.76
+    },
+    {
+      "word": "yang",
+      "start": 67.76,
+      "end": 67.82
+    },
+    {
+      "word": "tersisa",
+      "start": 67.82,
+      "end": 68.26
+    },
+    {
+      "word": "hanya",
+      "start": 68.26,
+      "end": 68.48
+    },
+    {
+      "word": "tumpukan",
+      "start": 68.48,
+      "end": 69.12
+    },
+    {
+      "word": "gelar",
+      "start": 69.12,
+      "end": 69.48
+    },
+    {
+      "word": "mewah",
+      "start": 69.48,
+      "end": 69.8
+    },
+    {
+      "word": "di",
+      "start": 69.8,
+      "end": 70.18
+    },
+    {
+      "word": "atas",
+      "start": 70.18,
+      "end": 70.38
+    },
+    {
+      "word": "bukti",
+      "start": 70.38,
+      "end": 70.8
+    },
+    {
+      "word": "mereka",
+      "start": 70.8,
+      "end": 71.1
+    },
+    {
+      "word": "sendiri.",
+      "start": 71.1,
+      "end": 71.94
+    },
+    {
+      "word": "Mahkota",
+      "start": 72.56,
+      "end": 73.02
+    },
+    {
+      "word": "kosong",
+      "start": 73.02,
+      "end": 73.34
+    },
+    {
+      "word": "itu",
+      "start": 73.34,
+      "end": 73.56
+    },
+    {
+      "word": "berhenti",
+      "start": 73.56,
+      "end": 74.06
+    },
+    {
+      "word": "di",
+      "start": 74.06,
+      "end": 74.28
+    },
+    {
+      "word": "sepatu",
+      "start": 74.28,
+      "end": 74.74
+    },
+    {
+      "word": "sang",
+      "start": 74.74,
+      "end": 74.9
+    },
+    {
+      "word": "badut.",
+      "start": 74.9,
+      "end": 75.16
+    },
+    {
+      "word": "Ia",
+      "start": 76.16,
+      "end": 76.3
+    },
+    {
+      "word": "tak",
+      "start": 76.3,
+      "end": 76.44
+    },
+    {
+      "word": "memakainya",
+      "start": 76.44,
+      "end": 76.88
+    },
+    {
+      "word": "di",
+      "start": 76.88,
+      "end": 77.04
+    },
+    {
+      "word": "dahi,",
+      "start": 77.04,
+      "end": 77.36
+    },
+    {
+      "word": "cukup",
+      "start": 77.36,
+      "end": 78.16
+    },
+    {
+      "word": "digantung",
+      "start": 78.16,
+      "end": 78.64
+    },
+    {
+      "word": "di",
+      "start": 78.64,
+      "end": 78.82
+    },
+    {
+      "word": "ujung",
+      "start": 78.82,
+      "end": 78.98
+    },
+    {
+      "word": "topi",
+      "start": 78.98,
+      "end": 79.44
+    },
+    {
+      "word": "bersama",
+      "start": 79.44,
+      "end": 80.2
+    },
+    {
+      "word": "lonceng",
+      "start": 80.2,
+      "end": 80.76
+    },
+    {
+      "word": "lelucon",
+      "start": 80.76,
+      "end": 81.28
+    },
+    {
+      "word": "istana.",
+      "start": 81.28,
+      "end": 81.7
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0,
+      "end": 5.04,
+      "text": " Raja wafat terlalu mendadak untuk penguasa yang gemar menunda pajak.",
+      "tokens": [
+        50365,
+        497,
+        12908,
+        261,
+        2792,
+        267,
+        1796,
+        75,
+        4929,
+        31161,
+        345,
+        514,
+        12711,
+        17289,
+        84,
+        9994,
+        5581,
+        7173,
+        289,
+        1706,
+        11946,
+        33819,
+        514,
+        13,
+        50617
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07437558,
+      "compression_ratio": 1.5614754,
+      "no_speech_prob": 0.00089645386
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 5.92,
+      "end": 10.28,
+      "text": " Belum dingin tahtanya, mahkota emas itu sudah bosan diam.",
+      "tokens": [
+        50661,
+        6248,
+        449,
+        21211,
+        259,
+        1846,
+        357,
+        8791,
+        11,
+        29926,
+        74,
+        5377,
+        846,
+        296,
+        9032,
+        24940,
+        30641,
+        282,
+        7484,
+        13,
+        50879
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07437558,
+      "compression_ratio": 1.5614754,
+      "no_speech_prob": 0.00089645386
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 11.0199995,
+      "end": 15.82,
+      "text": " Di meja perjamuan, tiga bangsawan langsung berkabung dengan cara paling jujur.",
+      "tokens": [
+        50916,
+        8789,
+        385,
+        2938,
+        680,
+        24267,
+        6139,
+        11,
+        256,
+        9900,
+        8550,
+        31287,
+        282,
+        2265,
+        32052,
+        5948,
+        74,
+        455,
+        1063,
+        13877,
+        10962,
+        49626,
+        3649,
+        73,
+        374,
+        13,
+        51156
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07437558,
+      "compression_ratio": 1.5614754,
+      "no_speech_prob": 0.00089645386
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 16.76,
+      "end": 21.199999,
+      "text": " Menghantam piala, mengunci kas, dan menakar racun.",
+      "tokens": [
+        51203,
+        29090,
+        71,
+        394,
+        335,
+        280,
+        831,
+        64,
+        11,
+        15330,
+        11228,
+        19173,
+        11,
+        3277,
+        1706,
+        514,
+        289,
+        4129,
+        409,
+        13,
+        51425
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07437558,
+      "compression_ratio": 1.5614754,
+      "no_speech_prob": 0.00089645386
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 22.039999,
+      "end": 24.439999,
+      "text": " Bibir mereka fasih mengucap sumpah setia.",
+      "tokens": [
+        51467,
+        31520,
+        347,
+        23171,
+        30632,
+        4247,
+        15330,
+        84,
+        9485,
+        262,
+        1420,
+        545,
+        992,
+        654,
+        13,
+        51587
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07437558,
+      "compression_ratio": 1.5614754,
+      "no_speech_prob": 0.00089645386
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 24.439999,
+      "end": 29.66,
+      "text": " Tangan menempel di dada, sementara bayangan di kaca patris sibuk mengasah belati.",
+      "tokens": [
+        51587,
+        314,
+        17017,
+        1706,
+        15970,
+        338,
+        1026,
+        274,
+        1538,
+        11,
+        369,
+        518,
+        2419,
+        13642,
+        17017,
+        1026,
+        350,
+        6628,
+        1947,
+        5714,
+        35505,
+        2034,
+        15330,
+        296,
+        545,
+        989,
+        6908,
+        13,
+        51848
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.07437558,
+      "compression_ratio": 1.5614754,
+      "no_speech_prob": 0.00089645386
+    },
+    {
+      "id": 6,
+      "seek": 3000,
+      "start": 30,
+      "end": 32.18,
+      "text": " Lalu tirai beludru terbuka.",
+      "tokens": [
+        50365,
+        441,
+        4929,
+        13807,
+        1301,
+        989,
+        532,
+        894,
+        1796,
+        65,
+        13599,
+        13,
+        50474
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1260823,
+      "compression_ratio": 1.5720524,
+      "no_speech_prob": 0.020309448
+    },
+    {
+      "id": 7,
+      "seek": 3000,
+      "start": 33.08,
+      "end": 35.68,
+      "text": " Sang Raja duduk tegak, matanya hampa.",
+      "tokens": [
+        50519,
+        19037,
+        497,
+        12908,
+        38512,
+        2034,
+        535,
+        70,
+        514,
+        11,
+        3803,
+        8791,
+        324,
+        2455,
+        64,
+        13,
+        50649
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1260823,
+      "compression_ratio": 1.5720524,
+      "no_speech_prob": 0.020309448
+    },
+    {
+      "id": 8,
+      "seek": 3000,
+      "start": 36.22,
+      "end": 39.48,
+      "text": " Telunjuknya terangkat pelan menghakimi seluruh ruangan.",
+      "tokens": [
+        50676,
+        27729,
+        409,
+        31140,
+        7457,
+        1796,
+        656,
+        20876,
+        6178,
+        282,
+        15330,
+        37253,
+        10121,
+        5851,
+        374,
+        3232,
+        5420,
+        17017,
+        13,
+        50839
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1260823,
+      "compression_ratio": 1.5720524,
+      "no_speech_prob": 0.020309448
+    },
+    {
+      "id": 9,
+      "seek": 3000,
+      "start": 40.34,
+      "end": 42.38,
+      "text": " Kepanikan memang pengacara terburuk.",
+      "tokens": [
+        50882,
+        591,
+        595,
+        282,
+        16048,
+        39290,
+        17289,
+        326,
+        2419,
+        1796,
+        13243,
+        2034,
+        13,
+        50984
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1260823,
+      "compression_ratio": 1.5720524,
+      "no_speech_prob": 0.020309448
+    },
+    {
+      "id": 10,
+      "seek": 3000,
+      "start": 42.8,
+      "end": 49.94,
+      "text": " Seketika mereka saling tuding, melempar belati, botol racun, dan daftar suap demi terlihat paling suci.",
+      "tokens": [
+        51005,
+        24285,
+        302,
+        5439,
+        23171,
+        1845,
+        278,
+        32602,
+        278,
+        11,
+        385,
+        10386,
+        2181,
+        989,
+        6908,
+        11,
+        10592,
+        401,
+        4129,
+        409,
+        11,
+        3277,
+        1120,
+        844,
+        289,
+        459,
+        569,
+        42188,
+        1796,
+        2081,
+        15178,
+        49626,
+        459,
+        537,
+        13,
+        51362
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1260823,
+      "compression_ratio": 1.5720524,
+      "no_speech_prob": 0.020309448
+    },
+    {
+      "id": 11,
+      "seek": 3000,
+      "start": 50.76,
+      "end": 53.52,
+      "text": " Padahal tak ada mujizat di balik kaca patri.",
+      "tokens": [
+        51403,
+        18691,
+        545,
+        304,
+        991,
+        11063,
+        30008,
+        590,
+        267,
+        1026,
+        3119,
+        1035,
+        350,
+        6628,
+        18311,
+        13,
+        51541
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1260823,
+      "compression_ratio": 1.5720524,
+      "no_speech_prob": 0.020309448
+    },
+    {
+      "id": 12,
+      "seek": 3000,
+      "start": 53.52,
+      "end": 57.079998,
+      "text": " Yang menggerakkan Sang Raja adalah si badut istana.",
+      "tokens": [
+        51541,
+        11978,
+        15330,
+        1321,
+        514,
+        5225,
+        19037,
+        497,
+        12908,
+        23555,
+        1511,
+        1578,
+        325,
+        1418,
+        2095,
+        13,
+        51719
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.1260823,
+      "compression_ratio": 1.5720524,
+      "no_speech_prob": 0.020309448
+    },
+    {
+      "id": 13,
+      "seek": 5708,
+      "start": 57.899998,
+      "end": 62.239998,
+      "text": " Satu palang untuk boneka, satu lagi menuntun keserakahan mereka.",
+      "tokens": [
+        50406,
+        5344,
+        84,
+        3984,
+        656,
+        12711,
+        9026,
+        2330,
+        11,
+        27679,
+        17742,
+        1706,
+        2760,
+        409,
+        16050,
+        260,
+        514,
+        21436,
+        23171,
+        13,
+        50623
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.08570149,
+      "compression_ratio": 1.548387,
+      "no_speech_prob": 0.000033974648
+    },
+    {
+      "id": 14,
+      "seek": 5708,
+      "start": 62.879997,
+      "end": 65.5,
+      "text": " Tiga guntingan kecil mengakhiri sandiwara.",
+      "tokens": [
+        50655,
+        314,
+        9900,
+        3874,
+        783,
+        282,
+        803,
+        3208,
+        15330,
+        14532,
+        12988,
+        4932,
+        72,
+        86,
+        2419,
+        13,
+        50786
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.08570149,
+      "compression_ratio": 1.548387,
+      "no_speech_prob": 0.000033974648
+    },
+    {
+      "id": 15,
+      "seek": 5708,
+      "start": 66.32,
+      "end": 71.46,
+      "text": " Saat benang putus, yang tersisa hanya tumpukan gelar mewah di atas bukti mereka sendiri.",
+      "tokens": [
+        50827,
+        6299,
+        267,
+        3271,
+        656,
+        829,
+        301,
+        11,
+        5581,
+        256,
+        433,
+        3837,
+        46291,
+        256,
+        1420,
+        22324,
+        4087,
+        289,
+        385,
+        37360,
+        1026,
+        412,
+        296,
+        758,
+        2320,
+        72,
+        23171,
+        39536,
+        13,
+        51084
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.08570149,
+      "compression_ratio": 1.548387,
+      "no_speech_prob": 0.000033974648
+    },
+    {
+      "id": 16,
+      "seek": 5708,
+      "start": 72.52,
+      "end": 75.18,
+      "text": " Mahkota kosong itu berhenti di sepatu sang badut.",
+      "tokens": [
+        51137,
+        10104,
+        74,
+        5377,
+        19532,
+        556,
+        9032,
+        5948,
+        71,
+        23012,
+        1026,
+        369,
+        11584,
+        84,
+        9980,
+        1578,
+        325,
+        13,
+        51270
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.08570149,
+      "compression_ratio": 1.548387,
+      "no_speech_prob": 0.000033974648
+    },
+    {
+      "id": 17,
+      "seek": 5708,
+      "start": 75.42,
+      "end": 82.14,
+      "text": " Ia tak memakainya di dahi, cukup digantung di ujung topi bersama lonceng lelucon istana.",
+      "tokens": [
+        51282,
+        286,
+        64,
+        991,
+        1334,
+        514,
+        491,
+        3016,
+        1026,
+        16800,
+        72,
+        11,
+        37485,
+        1010,
+        2528,
+        394,
+        1063,
+        1026,
+        344,
+        29773,
+        1192,
+        72,
+        32147,
+        2404,
+        9155,
+        66,
+        1501,
+        287,
+        338,
+        1311,
+        266,
+        1418,
+        2095,
+        13,
+        51618
+      ],
+      "temperature": 0,
+      "avg_logprob": -0.08570149,
+      "compression_ratio": 1.548387,
+      "no_speech_prob": 0.000033974648
+    }
+  ]
+}

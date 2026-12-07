@@ -1,0 +1,47 @@
+{
+  "lang": "id",
+  "voice": "Gacrux",
+  "defaultStyle": "dry wry theatrical storytelling",
+  "scenes": [
+    {
+      "id": "S1",
+      "style": "dry wry theatrical storytelling",
+      "text": "Raja wafat terlalu mendadak untuk penguasa yang gemar menunda pajak. <short pause> Belum dingin takhtanya, mahkota emas itu sudah bosan diam."
+    },
+    {
+      "id": "S2",
+      "style": "ironic observant storytelling",
+      "text": "Di meja perjamuan, tiga bangsawan langsung berkabung dengan cara paling jujur: <short pause> menghantam piala, mengunci kas, dan menakar racun."
+    },
+    {
+      "id": "S3",
+      "style": "hushed conspiratorial irony",
+      "text": "Bibir mereka fasih mengucap sumpah setia. <short pause> Tangan menempel di dada, sementara bayangan di kaca patri sibuk mengasah belati."
+    },
+    {
+      "id": "S4",
+      "style": "mock grand dramatic announcement",
+      "text": "Lalu tirai beludru terbuka. <short pause> Sang Raja duduk tegak, matanya hampa, telunjuknya terangkat pelan menghakimi seluruh ruangan."
+    },
+    {
+      "id": "S5",
+      "style": "brisk comic escalation",
+      "text": "Kepanikan memang pengacara terburuk. <short pause> Seketika mereka saling tuding, melempar belati, botol racun, dan daftar suap demi terlihat paling suci."
+    },
+    {
+      "id": "S6",
+      "style": "delighted sharp theatrical reveal",
+      "text": "Padahal tak ada mukjizat di balik kaca patri. <short pause> Yang menggerakkan sang Raja adalah si badut istana—satu palang untuk boneka, satu lagi menuntun keserakahan mereka."
+    },
+    {
+      "id": "S7",
+      "style": "crisp decisive punch",
+      "text": "Tiga guntingan kecil mengakhiri sandiwara. <short pause> Saat benang putus, yang tersisa hanya tumpukan gelar mewah di atas bukti mereka sendiri."
+    },
+    {
+      "id": "S8",
+      "style": "calm dry ironic closing",
+      "text": "Mahkota kosong itu berhenti di sepatu sang badut. <short pause> Ia tak memakainya di dahi—cukup digantung di ujung topi, bersama lonceng lelucon istana."
+    }
+  ]
+}

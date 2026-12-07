@@ -1,0 +1,122 @@
+name: QA, Look-Dev & Audio Pipeline
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Task to execute"
+        required: true
+        type: choice
+        options:
+          - lookdev
+          - sfx-fetch
+          - audio-mix
+          - qa
+          - style-ref
+
+jobs:
+  run-task:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - uses: actions/setup-python@v5
+        if: ${{ inputs.mode == 'audio-mix' }}
+        with:
+          python-version: "3.12"
+
+      - name: Ensure FFmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+          fi
+
+      - name: Cache Playwright browsers
+        if: ${{ inputs.mode != 'sfx-fetch' }}
+        id: pw-cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package.json') }}
+
+      - name: Install Node deps & headless Chromium
+        if: ${{ inputs.mode != 'sfx-fetch' }}
+        run: |
+          npm install --no-audit --no-fund
+          if [ "${{ steps.pw-cache.outputs.cache-hit }}" != "true" ]; then
+            npx playwright-core install chromium-headless-shell
+          fi
+
+      - name: Install Python audio deps
+        if: ${{ inputs.mode == 'audio-mix' }}
+        run: pip install --quiet numpy scipy soundfile
+
+      - name: Run Look-Dev & Asset QA
+        if: ${{ inputs.mode == 'lookdev' }}
+        run: node tools/still.mjs . --plan out/lookdev/plan.json
+
+      - name: Upload Look-Dev artifacts
+        if: ${{ inputs.mode == 'lookdev' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: lookdev-out
+          path: out/lookdev
+          retention-days: 1
+
+      - name: Fetch CC0 SFX
+        if: ${{ inputs.mode == 'sfx-fetch' }}
+        run: node tools/fetch-sfx.mjs
+
+      - name: Upload SFX artifacts
+        if: ${{ inputs.mode == 'sfx-fetch' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: sfx-out
+          path: assets/sfx
+          retention-days: 1
+
+      - name: Export events & build audio mix
+        if: ${{ inputs.mode == 'audio-mix' }}
+        run: |
+          node tools/events.mjs . --out audio/events.json
+          python3 audio/mix.py
+
+      - name: Upload audio mix artifacts
+        if: ${{ inputs.mode == 'audio-mix' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: audio-mix-out
+          path: |
+            audio/events.json
+            audio/mix.wav
+          retention-days: 1
+
+      - name: Run Contact-Sheet QA & Motion Gate
+        if: ${{ inputs.mode == 'qa' }}
+        run: node tools/still.mjs . --plan out/qa/plan.json
+
+      - name: Upload QA artifacts
+        if: ${{ inputs.mode == 'qa' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-out
+          path: out/qa
+          retention-days: 1
+
+      - name: Generate 2x2 style-ref.jpg
+        if: ${{ inputs.mode == 'style-ref' }}
+        run: |
+          TIMES=$(cat out/qa/style-ref-times.txt)
+          node tools/still.mjs . $TIMES --size 1280x720 --scale 0.75 --sheet style-ref.jpg
+
+      - name: Upload style-ref artifact
+        if: ${{ inputs.mode == 'style-ref' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: style-ref-out
+          path: style-ref.jpg
+          retention-days: 1
